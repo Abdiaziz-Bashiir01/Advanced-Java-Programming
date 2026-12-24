@@ -3,14 +3,24 @@ Advanced Java Programming course materials, lecture notes, practical examples, e
 
 # Advanced Java Programming
 
+![Java](https://img.shields.io/badge/Language-Java-orange)
+![Course](https://img.shields.io/badge/Course-Advanced%20Java-blue)
+![Database](https://img.shields.io/badge/Database-MySQL-green)
+![Chapters](https://img.shields.io/badge/Chapters-8-blue)
+
 ## Course Description
 
-This course provides students with advanced Java programming
-skills through graphical user interface development, networking,
-database connectivity, and web application development.
+Advanced Java Programming is a practical course designed to
+develop students' knowledge and skills in advanced Java
+application development.
 
-The course combines theoretical knowledge with practical
-examples, exercises, and real-world projects.
+The course covers graphical user interface programming,
+network programming, database connectivity, web application
+development, multithreading, collections, generics, and
+functional programming.
+
+The course combines theoretical lectures, practical examples,
+laboratory exercises, and real-world projects.
 
 ---
 
@@ -18,14 +28,17 @@ examples, exercises, and real-world projects.
 
 By the end of this course, students will be able to:
 
-- Develop desktop applications using AWT and Swing.
+- Develop desktop applications using Java AWT and Swing.
 - Implement event-driven programming.
-- Develop network-based applications.
-- Connect Java applications to relational databases.
-- Perform CRUD operations using JDBC.
+- Develop client-server applications using Java networking.
+- Connect Java applications to MySQL using JDBC.
+- Perform database CRUD operations.
 - Develop web applications using Java Servlets and JSP.
-- Integrate Java applications with MySQL databases.
-- Design and develop complete Java projects.
+- Implement multithreading and concurrent programming.
+- Use the Java Collections Framework effectively.
+- Develop reusable and type-safe programs using generics.
+- Process data using Lambda Expressions and the Stream API.
+- Design and develop complete Java applications.
 
 ---
 
@@ -82,15 +95,63 @@ By the end of this course, students will be able to:
 - 4.9 Developing a Java Web Application
 - 4.10 Exercises
 
-### Chapter 5: Final Course Project
+### Chapter 5: Java Multithreading and Concurrency
 
-- 5.1 Project Requirements
-- 5.2 System Analysis and Design
-- 5.3 Database Design
-- 5.4 User Interface Development
-- 5.5 Backend Development
-- 5.6 Database Integration
-- 5.7 Testing and Documentation
+- 5.1 Introduction to Multithreading
+- 5.2 Processes and Threads
+- 5.3 Thread Life Cycle
+- 5.4 Creating Threads Using the Thread Class
+- 5.5 Implementing the Runnable Interface
+- 5.6 Thread Methods and Priorities
+- 5.7 Thread Synchronization
+- 5.8 Introduction to the Executor Framework
+- 5.9 Practical Multithreaded Application
+- 5.10 Exercises
+
+### Chapter 6: Java Collections Framework
+
+- 6.1 Introduction to Collections
+- 6.2 Collections Framework Architecture
+- 6.3 The Collection Interface
+- 6.4 The List Interface
+- 6.5 ArrayList and LinkedList
+- 6.6 The Set Interface
+- 6.7 HashSet and TreeSet
+- 6.8 The Map Interface
+- 6.9 HashMap and TreeMap
+- 6.10 Iterators and Collection Traversal
+- 6.11 Comparable and Comparator
+- 6.12 Practical Collection Application
+- 6.13 Exercises
+
+### Chapter 7: Java Generics
+
+- 7.1 Introduction to Generics
+- 7.2 The Need for Generics
+- 7.3 Generic Classes
+- 7.4 Generic Methods
+- 7.5 Generic Interfaces
+- 7.6 Multiple Type Parameters
+- 7.7 Bounded Type Parameters
+- 7.8 Wildcards in Generics
+- 7.9 Type Erasure
+- 7.10 Practical Generic Application
+- 7.11 Exercises
+
+### Chapter 8: Lambda Expressions and Stream API
+
+- 8.1 Introduction to Functional Programming
+- 8.2 Functional Interfaces
+- 8.3 Lambda Expressions
+- 8.4 Method References
+- 8.5 Introduction to the Stream API
+- 8.6 Creating Streams
+- 8.7 Filtering and Mapping
+- 8.8 Sorting and Reducing
+- 8.9 Collectors
+- 8.10 Sequential and Parallel Streams
+- 8.11 Practical Data Processing Application
+- 8.12 Exercises
 
 ---
 
@@ -102,17 +163,19 @@ By the end of this course, students will be able to:
 - [MySQL Connector/J](https://dev.mysql.com/downloads/connector/j/)
 - [Apache Tomcat](https://tomcat.apache.org/)
 - [XAMPP](https://www.apachefriends.org/)
+- [Git](https://git-scm.com/)
 
 ---
 
 ## Recommended Books
 
-| No. | Book | Author | Link |
-|---|---|---|---|
-| 1 | Core Java – Volume I | Cay S. Horstmann | [Book](https://horstmann.com/corejava/) |
-| 2 | Core Java – Volume II | Cay S. Horstmann | [Book](https://horstmann.com/corejava/) |
-| 3 | Effective Java | Joshua Bloch | [Book](https://www.informit.com/store/effective-java-9780134685991) |
-| 4 | Core Java for the Impatient | Cay S. Horstmann | [Book](https://horstmann.com/javaimpatient/) |
+| No. | Book | Author |
+|---|---|---|
+| 1 | [Core Java, Volume I – Fundamentals](https://horstmann.com/corejava/) | Cay S. Horstmann |
+| 2 | [Core Java, Volume II – Advanced Features](https://horstmann.com/corejava/) | Cay S. Horstmann |
+| 3 | [Effective Java](https://www.informit.com/store/effective-java-9780134685991) | Joshua Bloch |
+| 4 | [Java Servlet Programming](https://www.oreilly.com/library/view/java-servlet-programming/9780596000400/) | Jason Hunter and William Crawford |
+| 5 | [Core Java for the Impatient](https://horstmann.com/javaimpatient/) | Cay S. Horstmann |
 
 ---
 
@@ -120,11 +183,11 @@ By the end of this course, students will be able to:
 
 ### Chapter 1: AWT and Swing
 
-- [Oracle – Java GUI Programming](https://docs.oracle.com/javase/tutorial/uiswing/)
+- [Oracle – Creating a GUI with Swing](https://docs.oracle.com/javase/tutorial/uiswing/)
 
 ### Chapter 2: Java Networking
 
-- [Oracle – Networking Tutorial](https://docs.oracle.com/javase/tutorial/networking/)
+- [Oracle – Custom Networking](https://docs.oracle.com/javase/tutorial/networking/)
 
 ### Chapter 3: JDBC
 
@@ -133,13 +196,30 @@ By the end of this course, students will be able to:
 
 ### Chapter 4: Java Servlets and JSP
 
-- [Apache Tomcat 9 Documentation](https://tomcat.apache.org/tomcat-9.0-doc/)
-- [JSP Documentation](https://tomcat.apache.org/tomcat-9.0-doc/jasper-howto.html)
+- [Apache Tomcat Documentation](https://tomcat.apache.org/tomcat-9.0-doc/)
+- [Apache Jasper JSP Documentation](https://tomcat.apache.org/tomcat-9.0-doc/jasper-howto.html)
+
+### Chapter 5: Multithreading and Concurrency
+
+- [Oracle – Concurrency Tutorial](https://docs.oracle.com/javase/tutorial/essential/concurrency/)
+
+### Chapter 6: Collections Framework
+
+- [Oracle – Collections Tutorial](https://docs.oracle.com/javase/tutorial/collections/)
+
+### Chapter 7: Java Generics
+
+- [Oracle – Generics Tutorial](https://docs.oracle.com/javase/tutorial/java/generics/)
+
+### Chapter 8: Lambda Expressions and Stream API
+
+- [Oracle – Lambda Expressions](https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html)
+- [Java Stream API Documentation](https://docs.oracle.com/en/java/javase/21/docs/api/java.base/java/util/stream/package-summary.html)
 
 ### General Java Resources
 
-- [Learn Java – Dev.java](https://dev.java/learn/)
-- [Java API Documentation](https://docs.oracle.com/en/java/javase/21/docs/api/)
+- [Learn Java](https://dev.java/learn/)
+- [Java 21 API Documentation](https://docs.oracle.com/en/java/javase/21/docs/api/)
 
 ---
 
@@ -149,41 +229,66 @@ By the end of this course, students will be able to:
 Advanced-Java-Programming/
 │
 ├── README.md
+│
 ├── Chapter-01-AWT-and-Swing/
 ├── Chapter-02-Java-Networking/
 ├── Chapter-03-JDBC/
 ├── Chapter-04-Servlets-and-JSP/
-├── Chapter-05-Final-Project/
+├── Chapter-05-Multithreading/
+├── Chapter-06-Collections-Framework/
+├── Chapter-07-Java-Generics/
+├── Chapter-08-Streams-and-Lambda/
+│
+├── Final-Project/
+│
 └── Resources/
+    ├── Recommended-Books.md
+    └── Lecture-Notes.md
 ```
 
 ---
 
 ## Practical Learning
 
-Each chapter will include:
+Each chapter will contain:
 
-- Lecture notes
-- Chapter outline
-- Learning objectives
-- Java source code
-- Practical examples
-- Student exercises
-- Mini projects
+- Chapter Introduction
+- Learning Objectives
+- Theoretical Lecture Notes
+- Java Source Code
+- Practical Examples
+- Laboratory Exercises
+- Student Assignments
+- Mini Projects
 
 ---
 
-## Final Project
+## Final Course Project
 
-Students will develop a complete Java-based management
-system by applying the concepts covered throughout
-the course.
+Students will develop a complete Java-based application
+by integrating the concepts covered throughout the course.
+
+### Suggested Projects
+
+- Student Management System
+- Library Management System
+- Hospital Management System
+- Inventory Management System
+- Banking Management System
+- School Management System
 
 ---
 
 ## Course Instructor
-Eng Abdiaziz Bashiir
+## Eng Abdiaziz Bashiir
+
 Advanced Java Programming Instructor
+
+---
+
+## Course Motto
+
+**Learn, Practice, Build, and Innovate.**
 
 
 ---
