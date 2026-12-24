@@ -291,8 +291,3 @@ Advanced Java Programming Instructor
 **Learn, Practice, Build, and Innovate.**
 
 
----
-
-## Course Motto
-
-Learn, Practice, Build, and Innovate.
